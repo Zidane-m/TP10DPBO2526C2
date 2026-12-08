@@ -1,0 +1,16 @@
+# Rencana internal pengerjaan
+plan.md
+
+# File editor dan IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# File sistem operasi
+.DS_Store
+Thumbs.db
+
+# File log dan sementara
+*.log
+*.tmp

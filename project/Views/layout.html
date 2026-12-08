@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{title}} - Kedai Kopi</title>
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+
+<body>
+    <div class="container">
+        <nav class="navbar">
+            <span class="brand">Kedai Kopi</span>
+            <div class="nav-links">
+                <a href="index.php?entity=kategori" class="{{nav_kategori}}">Kategori</a>
+                <a href="index.php?entity=menu" class="{{nav_menu}}">Menu</a>
+                <a href="index.php?entity=pelanggan" class="{{nav_pelanggan}}">Pelanggan</a>
+                <a href="index.php?entity=pesanan" class="{{nav_pesanan}}">Pesanan</a>
+            </div>
+        </nav>
+
+        <main class="card">
+            {{content}}
+        </main>
+    </div>
+</body>
+
+</html>

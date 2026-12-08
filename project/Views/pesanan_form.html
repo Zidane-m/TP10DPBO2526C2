@@ -1,0 +1,34 @@
+<div class="page-header">
+    <h2>{{form_title}}</h2>
+</div>
+
+<form action="{{form_action}}" method="POST">
+    <div class="form-group">
+        <label for="id_pelanggan">Pelanggan</label>
+        <select id="id_pelanggan" name="id_pelanggan" required>
+            {{pelanggan_options}}
+        </select>
+    </div>
+
+    <div class="form-group">
+        <label for="id_menu">Menu</label>
+        <select id="id_menu" name="id_menu" required>
+            {{menu_options}}
+        </select>
+    </div>
+
+    <div class="form-group">
+        <label for="jumlah">Jumlah</label>
+        <input id="jumlah" type="number" name="jumlah" value="{{jumlah}}" min="1" required>
+    </div>
+
+    <div class="form-group">
+        <label for="tanggal_pesan">Tanggal Pesan</label>
+        <input id="tanggal_pesan" type="date" name="tanggal_pesan" value="{{tanggal_pesan}}" required>
+    </div>
+
+    <div class="form-actions">
+        <button type="submit" class="btn btn-primary">Simpan</button>
+        <a href="index.php?entity=pesanan&action=list" class="btn btn-secondary">Batal</a>
+    </div>
+</form>

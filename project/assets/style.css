@@ -1,0 +1,208 @@
+/* Gaya dasar halaman untuk aplikasi Sistem Manajemen Kedai Kopi */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #faf6f0;
+    color: #2c1d15;
+    line-height: 1.5;
+    padding: 24px 16px;
+}
+
+/* Wadah utama di tengah halaman */
+.container {
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+/* Bilah navigasi atas */
+.navbar {
+    background-color: #4a2e1f;
+    color: #ffffff;
+    padding: 16px 24px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.brand {
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    color: #f3e8dc;
+    text-decoration: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    background-color: #b06a32;
+    color: #ffffff;
+}
+
+/* Kartu konten utama */
+.card {
+    background-color: #ffffff;
+    border: 1px solid #e5d8c8;
+    border-radius: 10px;
+    padding: 24px;
+}
+
+/* Bagian kepala konten berisi judul dan tombol tambah */
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 22px;
+    color: #3d2417;
+}
+
+/* Gaya tombol dan tautan aksi */
+.btn {
+    display: inline-block;
+    padding: 9px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-primary {
+    background-color: #6f422a;
+    color: #ffffff;
+}
+
+.btn-primary:hover {
+    background-color: #573320;
+}
+
+.btn-secondary {
+    background-color: #e8ddd0;
+    color: #3d2417;
+}
+
+.btn-secondary:hover {
+    background-color: #d9c8b4;
+}
+
+/* Tabel daftar data */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 8px;
+}
+
+thead th {
+    background-color: #f3eae0;
+    color: #3d2417;
+    text-align: left;
+    padding: 12px 14px;
+    font-size: 14px;
+    border-bottom: 2px solid #dfd0be;
+}
+
+tbody td {
+    padding: 12px 14px;
+    border-bottom: 1px solid #eee3d7;
+    font-size: 14px;
+}
+
+tbody tr:hover {
+    background-color: #fcf9f5;
+}
+
+.action-cell {
+    white-space: nowrap;
+}
+
+.action-link {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    margin-right: 6px;
+}
+
+.action-edit {
+    background-color: #e6f0fa;
+    color: #1f5a99;
+}
+
+.action-edit:hover {
+    background-color: #cfe3f7;
+}
+
+.action-delete {
+    background-color: #fde8e8;
+    color: #a82828;
+}
+
+.action-delete:hover {
+    background-color: #fbd0d0;
+}
+
+/* Gaya formulir tambah dan ubah data */
+.form-group {
+    margin-bottom: 16px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #3d2417;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #d5c3ae;
+    border-radius: 6px;
+    font-size: 14px;
+    background-color: #ffffff;
+    color: #2c1d15;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: #6f422a;
+}
+
+.form-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}

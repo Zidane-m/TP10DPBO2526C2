@@ -1,0 +1,15 @@
+<?php
+
+// Konfigurasi koneksi database MySQL menggunakan PDO
+$host = 'localhost';
+$database = 'kedai_kopi_db';
+$username = 'root';
+$password = '';
+
+$dsn = "mysql:host={$host};dbname={$database};charset=utf8mb4";
+
+// Membuat objek koneksi PDO dengan mode error exception dan hasil array asosiatif
+$pdo = new PDO($dsn, $username, $password, [
+    PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
+    PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
+]);
