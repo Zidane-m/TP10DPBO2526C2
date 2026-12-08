@@ -1,4 +1,4 @@
-# TP10DPBO2526C2 — Sistem Manajemen Kedai Kopi (MVVM)
+# TP10DPBO2526C2 - Sistem Manajemen Kedai Kopi (MVVM)
 
 ## Janji
 
@@ -35,7 +35,7 @@ Aplikasi ini adalah **Sistem Manajemen Kedai Kopi** yang dibangun menggunakan PH
 
 ## Skema Database
 
-Database `kedai_kopi_db` (berkas SQL: `project/database/kedai_kopi.sql`) memiliki **4 tabel** dan **3 relasi *Primary Key – Foreign Key***:
+Database `kedai_kopi_db` (berkas SQL: `project/database/kedai_kopi.sql`) memiliki **4 tabel** dan **3 relasi *Primary Key - Foreign Key***:
 
 1. **`kategori`**
    - `id` (`INT`, PK, `AUTO_INCREMENT`)
@@ -44,7 +44,7 @@ Database `kedai_kopi_db` (berkas SQL: `project/database/kedai_kopi.sql`) memilik
 
 2. **`menu`**
    - `id` (`INT`, PK, `AUTO_INCREMENT`)
-   - `id_kategori` (`INT`, FK → `kategori.id`, `ON DELETE CASCADE`)
+   - `id_kategori` (`INT`, FK -> `kategori.id`, `ON DELETE CASCADE`)
    - `nama_menu` (`VARCHAR(100)`)
    - `harga` (`INT`)
 
@@ -55,8 +55,8 @@ Database `kedai_kopi_db` (berkas SQL: `project/database/kedai_kopi.sql`) memilik
 
 4. **`pesanan`**
    - `id` (`INT`, PK, `AUTO_INCREMENT`)
-   - `id_menu` (`INT`, FK → `menu.id`, `ON DELETE CASCADE`)
-   - `id_pelanggan` (`INT`, FK → `pelanggan.id`, `ON DELETE CASCADE`)
+   - `id_menu` (`INT`, FK -> `menu.id`, `ON DELETE CASCADE`)
+   - `id_pelanggan` (`INT`, FK -> `pelanggan.id`, `ON DELETE CASCADE`)
    - `jumlah` (`INT`)
    - `tanggal_pesan` (`DATE`)
 
@@ -135,6 +135,7 @@ TP10DPBO2526C2/
 │   │   └── pesanan_form.html
 │   └── index.php
 ├── dokumentasi/
+│   └── Screenrecord_TP10.mp4
 └── README.md
 ```
 
